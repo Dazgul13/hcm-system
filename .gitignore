@@ -1,0 +1,52 @@
+# ─── Environment variables ───────────────────────────────────────────────────
+# These hold Firebase keys, service account credentials, and other secrets.
+# NEVER commit these. Use .env.example as a safe template instead.
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+
+# ─── Firebase service account keys ───────────────────────────────────────────
+# If you use a local JSON file for GOOGLE_APPLICATION_CREDENTIALS, keep it out.
+serviceAccount.json
+*serviceAccount*.json
+*service-account*.json
+firebase-adminsdk*.json
+
+# ─── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+
+# ─── Build output ────────────────────────────────────────────────────────────
+# Vite (frontend)
+frontend/dist/
+frontend/.vite/
+# Stray root-level dist (from firebase init)
+/dist/
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Runtime / OS ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Editor / Kiro workspace files ───────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.agents/
+skills-lock.json
